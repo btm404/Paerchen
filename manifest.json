@@ -1,0 +1,15 @@
+{
+  "id": "/Paerchen/",
+  "name": "Pärchen · tangomike",
+  "short_name": "Pärchen",
+  "lang": "de",
+  "start_url": "/Paerchen/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#DFC59D",
+  "theme_color": "#DFC59D",
+  "icons": [
+    {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}
